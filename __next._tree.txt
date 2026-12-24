@@ -1,2 +1,2 @@
 :HL["/game-sale-aggregator/_next/static/css/6f183c85c7c5016d.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"2zt8hPXD9Lqsg-gh-WD4K"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"uOvaBRRJj6KR7ZYoZ7vQK"}
